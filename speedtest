@@ -1,0 +1,29 @@
+# 🛰️ Python Network Speed Test App
+
+This is a simple Python application that measures your **internet download speed**, **upload speed**, and **latency (ping)** using the `speedtest-cli` library. It also provides a **visual bar chart** of the results using `matplotlib`.
+
+---
+
+## 📋 Features
+- ✅ Measures **download speed (Mbps)**
+- ✅ Measures **upload speed (Mbps)**
+- ✅ Measures **ping / latency (ms)**
+- ✅ Displays results in a **simple bar chart**
+- ✅ Easy to run in a terminal or Jupyter Notebook
+
+---
+
+## 🧠 What You’ll Learn
+This project helps you practice:
+- Working with **third-party Python libraries**
+- Measuring **network performance metrics**
+- Creating **basic data visualizations**
+- Sharing your work on **GitHub**
+
+---
+
+## 🛠️ Requirements
+Make sure you have Python 3 installed, then install the dependencies:
+
+```bash
+pip install -r requirements.txt
